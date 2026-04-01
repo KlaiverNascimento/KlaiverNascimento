@@ -2,7 +2,7 @@
 
 **`Estudante de programação`**
 
-Me chamo Klaiver do Nascimento Coutinho, tenho 19 anos e sou natural do Espirito Santo. Atualmente, estou cursando Sistema de informação na faculdade Multivix. Gosto muito de tecnologia e estou começando na área, estou ainda obtendo conhecimento em algumas linguagens de programação e pensei em começar a compartilhar meus projetos e códigos através do github.
+Me chamo Klaiver do Nascimento Coutinho, tenho 20 anos e sou natural do Espirito Santo. Atualmente, estou cursando Sistema de informação na faculdade Multivix. Gosto muito de tecnologia e estou começando na área, estou ainda obtendo conhecimento em algumas linguagens de programação e pensei em começar a compartilhar meus projetos e códigos através do github.
 
 <p align="left">
     </a> 
